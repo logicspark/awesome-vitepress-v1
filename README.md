@@ -103,6 +103,7 @@
 - [RSS](https://github.com/ATQQ/sugar-blog/tree/master/packages/vitepress-plugin-rss) - Generate RSS feed for your site
 - [vitepress-openapi](https://github.com/enzonotario/vitepress-openapi) - Generate VitePress API Documentation from OpenAPI Specification
 - [Versioning](https://github.com/IMB11/vitepress-versioning-plugin) - Add versioning support
+- [VitePress Swiper](https://github.com/cssnr/vitepress-swiper) - A [SwiperJS](https://swiperjs.com/) Photo Gallery Plugin w/ Custom Options. [Documentation](https://vitepress-swiper.cssnr.com/).
 
 ## :art: Themes
 
