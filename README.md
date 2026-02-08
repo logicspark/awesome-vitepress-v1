@@ -123,6 +123,7 @@
 - [hexo-theme-yun](https://github.com/YunYouJun/hexo-theme-yun) - A blog style theme for vitepress
 - [vitepress-theme-api](https://github.com/logicspark/vitepress-theme-api) - An API document theme for Vitepress
 - [vitepress-theme-carbon](https://github.com/brenoepics/vitepress-carbon) - A GitHub-like theme for Vitepress
+- [folder-tree](https://github.com/s00d/vitepress-plugin-folder-tree) - Interactive, collapsible file/folder tree diagrams for VitePress
 
 
 ## :card_index_dividers: Projects Using VitePress
