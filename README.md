@@ -103,7 +103,7 @@
 - [RSS](https://github.com/ATQQ/sugar-blog/tree/master/packages/vitepress-plugin-rss) - Generate RSS feed for your site
 - [vitepress-openapi](https://github.com/enzonotario/vitepress-openapi) - Generate VitePress API Documentation from OpenAPI Specification
 - [Versioning](https://github.com/IMB11/vitepress-versioning-plugin) - Add versioning support
-- [Chartjs](https://github.com/s00d/vitepress-plugin-chartjs) - Add render charts from markdown code blocks
+- [vitepress-plugin-chartjs](https://github.com/s00d/vitepress-plugin-chartjs) - Add render charts from markdown code blocks
 
 ## :art: Themes
 
