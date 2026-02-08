@@ -103,6 +103,7 @@
 - [RSS](https://github.com/ATQQ/sugar-blog/tree/master/packages/vitepress-plugin-rss) - Generate RSS feed for your site
 - [vitepress-openapi](https://github.com/enzonotario/vitepress-openapi) - Generate VitePress API Documentation from OpenAPI Specification
 - [Versioning](https://github.com/IMB11/vitepress-versioning-plugin) - Add versioning support
+- [vitepress-plugin-folder-tree](https://github.com/s00d/vitepress-plugin-folder-tree) - Interactive, collapsible file/folder tree diagrams for VitePress
 
 ## :art: Themes
 
@@ -123,7 +124,6 @@
 - [hexo-theme-yun](https://github.com/YunYouJun/hexo-theme-yun) - A blog style theme for vitepress
 - [vitepress-theme-api](https://github.com/logicspark/vitepress-theme-api) - An API document theme for Vitepress
 - [vitepress-theme-carbon](https://github.com/brenoepics/vitepress-carbon) - A GitHub-like theme for Vitepress
-- [folder-tree](https://github.com/s00d/vitepress-plugin-folder-tree) - Interactive, collapsible file/folder tree diagrams for VitePress
 
 
 ## :card_index_dividers: Projects Using VitePress
