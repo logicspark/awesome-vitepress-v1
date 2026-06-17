@@ -103,6 +103,7 @@
 - [RSS](https://github.com/ATQQ/sugar-blog/tree/master/packages/vitepress-plugin-rss) - Generate RSS feed for your site
 - [vitepress-openapi](https://github.com/enzonotario/vitepress-openapi) - Generate VitePress API Documentation from OpenAPI Specification
 - [Versioning](https://github.com/IMB11/vitepress-versioning-plugin) - Add versioning support
+- [vitepress-plugin-responsive-images](https://github.com/shishengkai/vitepress-plugin-responsive-images) - Auto-generate AVIF/WebP responsive `<picture>` elements from local Markdown images to improve PageSpeed and load times.
 
 ## :art: Themes
 
