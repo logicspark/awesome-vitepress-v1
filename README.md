@@ -103,6 +103,7 @@
 - [RSS](https://github.com/ATQQ/sugar-blog/tree/master/packages/vitepress-plugin-rss) - Generate RSS feed for your site
 - [vitepress-openapi](https://github.com/enzonotario/vitepress-openapi) - Generate VitePress API Documentation from OpenAPI Specification
 - [Versioning](https://github.com/IMB11/vitepress-versioning-plugin) - Add versioning support
+- [@i18n-micro/vitepress](https://github.com/s00d/nuxt-i18n-micro/tree/main/packages/vitepress) - Runtime i18n for VitePress: JSON dictionaries, `$t` / components in markdown, locale path sync
 
 ## :art: Themes
 
